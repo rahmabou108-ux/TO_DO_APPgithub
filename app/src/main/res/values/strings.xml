@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My To-Do App</string>
+
+    <string-array name="priority_levels">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+</resources>
